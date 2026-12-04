@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101a28">
+<title>Luta de Classes — Objetivos secretos</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="page-shell">
+<header class="topbar"><div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><div><p class="eyebrow">Jogo político-estratégico</p><h1>Luta de Classes</h1></div></div><button id="reset" class="reset" type="button">Reiniciar baralho</button></header>
+<main>
+<section class="intro"><p class="eyebrow">Objetivos secretos</p><h2>Sorteie seu país</h2><p>Conduza o país às três condições da sua carta para vencer a partida.</p></section>
+<section class="play-area" aria-label="Sorteio de objetivos">
+<div class="deck-meta"><span><span id="remaining">16</span> cartas restantes</span><span><span id="drawn">0</span> / 16 sorteadas</span></div>
+<div class="progress" role="progressbar" aria-label="Cartas sorteadas" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0"><div id="progressFill"></div></div>
+<div id="stage" class="stage"></div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<div class="actions"><button id="draw" class="primary" type="button">Sortear objetivo <span aria-hidden="true">↗</span></button><button id="hide" class="secondary" type="button" hidden>Ocultar carta</button></div>
+</section>
+</main>
+<footer><span>16 objetivos · 3 condições simultâneas</span><span>Não revele seu objetivo aos adversários.</span></footer>
+</div>
+<noscript>Ative o JavaScript para realizar o sorteio.</noscript>
+</body>
+</html>
